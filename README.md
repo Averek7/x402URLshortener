@@ -98,6 +98,10 @@ Environment variables:
     FACILITATOR_PRIVATE_KEY=
     CONTRACT_ADDRESS=
     PAYMENT_RECEIVER=
+    GOOGLE_SAFE_BROWSING_API_KEY=        # optional, enables Safe Browsing checks
+    ABUSE_REDIRECT_CHECK_ENABLED=false   # optional, set true to inspect redirect chains
+    ABUSE_SAFE_BROWSING_FAIL_CLOSED=false
+    ABUSE_AUDIT_LOG_PATH=                # optional, defaults to server/data/abuse-audit.jsonl
 
 ## 🎨 Frontend Setup
 
@@ -120,7 +124,8 @@ Fix: Fund facilitator wallet.
 - Base Sepolia Smart Contract\
 - Wallet-based payments via x402\
 - Full redirect system\
-- Decentralized storage guarantees immutability
+- Decentralized storage guarantees immutability\
+- Abuse Sentinel pre-payment checks and redirect quarantine enforcement
 
 ## 🏭 Production-Ready UX Upgrade
 
