@@ -98,6 +98,10 @@ Environment variables:
     FACILITATOR_PRIVATE_KEY=
     CONTRACT_ADDRESS=
     PAYMENT_RECEIVER=
+    GOOGLE_SAFE_BROWSING_API_KEY=        # optional, enables Safe Browsing checks
+    ABUSE_REDIRECT_CHECK_ENABLED=false   # optional, set true to inspect redirect chains
+    ABUSE_SAFE_BROWSING_FAIL_CLOSED=false
+    ABUSE_AUDIT_LOG_PATH=                # optional, defaults to server/data/abuse-audit.jsonl
 
 ## 🎨 Frontend Setup
 
@@ -120,7 +124,29 @@ Fix: Fund facilitator wallet.
 - Base Sepolia Smart Contract\
 - Wallet-based payments via x402\
 - Full redirect system\
-- Decentralized storage guarantees immutability
+- Decentralized storage guarantees immutability\
+- Abuse Sentinel pre-payment checks and redirect quarantine enforcement
+
+## 🏭 Production-Ready UX Upgrade
+
+The frontend has been redesigned as a LinkOps-style console rather than a demo form:
+
+- Wallet state, connect, and disconnect controls in the application header
+- URL normalization and client-side validation before paid requests
+- Payment and creation loading states with success/error feedback
+- Copy and Base Sepolia explorer actions after link creation
+- Operational signals for payment, chain settlement, redirect, and wallet-gated writes
+- Responsive layout for desktop and mobile product usage
+
+## 🤖 Agentic AI Add-Ups
+
+These are practical AI agents that can be layered onto the shortener:
+
+- **Intent-aware campaign agent:** accepts a brief and proposes branded slugs, UTM tags, campaign labels, expiry windows, and owner metadata.
+- **Autonomous abuse sentinel:** evaluates destination reputation, redirect chains, malware/phishing signals, and suspicious click bursts; can quarantine risky short links.
+- **Conversion analyst agent:** monitors click trends, flags anomalies, and generates plain-English recommendations for audience-specific landing pages.
+- **Policy and compliance copilot:** checks links against allowlists, jurisdiction rules, brand-safety constraints, and organization-level publishing policies.
+- **Lifecycle agent:** automatically reminds owners to rotate, expire, archive, or revalidate stale links based on traffic and business context.
 
 ## 🏁 Pending
 
